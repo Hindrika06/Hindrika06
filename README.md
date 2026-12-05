@@ -119,15 +119,18 @@ SSC	Sri Chaitanya Techno School	98%
   <img src="https://skillicons.dev/icons?i=figma,ps,ae&theme=dark" /><br/><br/>
   <img src="https://img.shields.io/badge/Canva-Design-EF93C4?style=for-the-badge&logo=canva&logoColor=white" />
 </p><h2 align="center">📊 GitHub Analytics</h2>
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hindrika06&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hindrika06&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Hindrika06&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" />
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hindrika06&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" />
 </p><h3 align="center">🔥 Contribution Streak</h3>
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Hindrika06&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=FF69B4&sideLabels=F8BBD0&currStreakNum=EF93C4&sideNums=FF69B4&dates=F8BBD0" />
 </p><h3 align="center">🌷 Contribution Activity</h3>
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hindrika06&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hindrika06&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" />
 </p><h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 <p align="center">
   <picture>
